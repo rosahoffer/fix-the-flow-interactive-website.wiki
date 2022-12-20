@@ -8,9 +8,13 @@ Voor het uitvoeren van de user test ben ik begonnen met het schrijven van taken,
 
 [user-test-interactive-website.pdf](https://github.com/rosahoffer/fix-the-flow-interactive-website/files/10267436/user-test-interactive-website.pdf)
 
+**Test 1**
+
 De eerste user-test heb ik uitgevoerd bij Yulan. Hier ging de test een beetje fout. Ze ging namelijk als eerst kijken in de nav-bar, waarbij ze bij de knop “doneren” kwam. Hier dacht ze dat ze moest wezen om een stekje te kunnen aanmelden. Dit vond ik erg interessant, want ik dacht namelijk dat het vrij duidelijk was helaas.
 
-Hierna heb ik een test uitgevoerd bij Diego, deze test ging in 1 keer goed en vond het superduidelijk, hoe je een stekje kon aanmelden.
+**Test 2**
+
+Hierna heb ik een test uitgevoerd bij Diego, deze test ging in 1 keer goed en vond het super duidelijk, hoe je een stekje kon aanmelden.
 
 Deze uitkomsten vond ik 50/50, want nu wist ik eigenlijk niet of het duidelijk was. Dus ik ben doorgegaan naar nog een test bij een andere klasgenoot en die test ging ook in 1 keer goed. 
 
