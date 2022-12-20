@@ -1,7 +1,3 @@
-### User-Test
-
-***
-
 Voor het uitvoeren van de user test ben ik begonnen met het schrijven van taken, hierna heb ik 1 taak uitgekozen om er een scenario voor te schrijven. 
 
 **Mijn scenario is gebaseerd op mijn gekozen user-story;** 
