@@ -8,7 +8,9 @@ Voor het uitvoeren van de user test ben ik begonnen met het schrijven van taken,
 
 * _Als buurtbewoner van Amsterdam Oost wil ik een stekje kunnen toevoegen met behulp van een formulier_
 
-[Check hier de documentatie](user-test-interactive-website.pdf)
+**_Bekijk hieronder de documentatie voor de user test_**
+
+[user-test-interactive-website.pdf](https://github.com/rosahoffer/fix-the-flow-interactive-website/files/10267436/user-test-interactive-website.pdf)
 
 De eerste user-test heb ik uitgevoerd bij Yulan. Hier ging de test een beetje fout. Ze ging namelijk als eerst kijken in de nav-bar, waarbij ze bij de knop “doneren” kwam. Hier dacht ze dat ze moest wezen om een stekje te kunnen aanmelden. Dit vond ik erg interessant, want ik dacht namelijk dat het vrij duidelijk was helaas.
 
